@@ -13,7 +13,7 @@ function SideBar() {
     <div className="w-80 h-screen text-white flex flex-col justify-between px-6 py-10 shadow-2xl bg-linear-to-b from-sky-500 to-blue-700">
       <div className="text-center">
         <h2 className="font-extrabold text-2xl">SAROJ YADAV</h2>
-        <p className="font-semibold py-3">FRONTEND DEVELOPER</p>
+        <p className="font-semibold py-3">FRONTEND DEVELOPER.</p>
       </div>
       <div className="flex flex-col items-center justify-center">
         <img
